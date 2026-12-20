@@ -1,4 +1,4 @@
-# 🎥 YouTube Transcript RAG Q&A
+# YouTube Transcript RAG Q&A
 
 A Retrieval-Augmented Generation (RAG) system that lets you paste any
 YouTube video link and ask natural-language questions about its content.
